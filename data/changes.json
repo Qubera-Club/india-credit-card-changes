@@ -1,0 +1,1605 @@
+{
+  "updated": "2026-11-30",
+  "changes": [
+    {
+      "id": "amex-mrcc-fee-waiver-removed-nov-2026",
+      "bank": "American Express",
+      "cards": [
+        "Membership Rewards Credit Card"
+      ],
+      "card_slugs": [
+        "amex-membership-rewards-credit-card"
+      ],
+      "effective_date": "2026-11-15",
+      "announced_date": null,
+      "type": "fee",
+      "direction": "worse",
+      "title": "MRCC: 50% annual fee waiver on Rs 90,000 spend removed",
+      "summary": "The 50% annual fee waiver earned by spending Rs 90,000 in a membership year is no longer available.",
+      "before": "50% annual fee waiver on Rs 90,000+ annual spend",
+      "after": "No spend-based fee waiver",
+      "source_url": "https://www.americanexpress.com/en-in/support/digital/consumer-experience-updates/",
+      "source_title": "Consumer Experience Updates | American Express IN",
+      "verified_on": "2026-11-30"
+    },
+    {
+      "id": "amex-mr-points-no-pooling-nov-2026",
+      "bank": "American Express",
+      "cards": [
+        "All Amex India cards"
+      ],
+      "card_slugs": [
+        null
+      ],
+      "effective_date": "2026-11-15",
+      "announced_date": null,
+      "type": "rewards",
+      "direction": "worse",
+      "title": "Membership Rewards points can no longer be moved between cards",
+      "summary": "Points are now held per card and must be redeemed from that card's balance. Points also pause if a payment is overdue at the next statement.",
+      "before": "Points could be transferred between a member's cards",
+      "after": "Points balance kept per card; transfers between cards permanently discontinued",
+      "source_url": "https://www.americanexpress.com/en-in/support/digital/consumer-experience-updates/",
+      "source_title": "Consumer Experience Updates | American Express IN",
+      "verified_on": "2026-11-30"
+    },
+    {
+      "id": "axis-select-district-bogo-spend-nov-2026",
+      "bank": "Axis Bank",
+      "cards": [
+        "Axis Bank SELECT"
+      ],
+      "card_slugs": [
+        "axis-bank-select-credit-card"
+      ],
+      "effective_date": "2026-11-01",
+      "announced_date": null,
+      "type": "other",
+      "direction": "worse",
+      "title": "SELECT: District buy-one-get-one now needs Rs 25,000 spend in 3 months",
+      "summary": "The District movie buy-one-get-one offer now needs Rs 25,000 spend in the previous 3 months. New cards are exempt for the first months.",
+      "before": null,
+      "after": "Rs 25,000 spend in previous 3 months required for District BOGO",
+      "source_url": "https://campaign.axis.bank.in/generic/terms-and-conditions-select.pdf",
+      "source_title": "Revision of SELECT Credit Card Terms and Conditions",
+      "verified_on": "2026-11-30"
+    },
+    {
+      "id": "idfc-no-rewards-international-oct-2026",
+      "bank": "IDFC FIRST Bank",
+      "cards": [
+        "Most IDFC FIRST credit cards (except Ashva, Mayura, Gaj, FIRST Private, WOW!, WOW! Black, IndiGo)"
+      ],
+      "card_slugs": [
+        null
+      ],
+      "effective_date": "2026-10-26",
+      "announced_date": null,
+      "type": "rewards",
+      "direction": "worse",
+      "title": "International spends stop earning reward points on most IDFC FIRST cards",
+      "summary": "Because forex markup is now zero, international transactions no longer earn points except on a few premium and co-branded cards.",
+      "before": null,
+      "after": "No reward points on international transactions",
+      "source_url": "https://www.idfcfirst.bank.in/content/dam/idfcfirstbank/pdf/credit-card/Credit-Card-Communication1-Sep-26.pdf",
+      "source_title": "Important update regarding your IDFC FIRST Bank Credit Card: Zero Forex Markup",
+      "verified_on": "2026-11-30"
+    },
+    {
+      "id": "amex-platinum-travel-lounge-spend-oct-2026",
+      "bank": "American Express",
+      "cards": [
+        "Platinum Travel Credit Card"
+      ],
+      "card_slugs": [
+        "american-express-platinum-travel-credit-card"
+      ],
+      "effective_date": "2026-10-01",
+      "announced_date": null,
+      "type": "lounge",
+      "direction": "worse",
+      "title": "Platinum Travel: domestic lounge visits now need quarterly spend",
+      "summary": "Two domestic lounge visits a quarter unlock only after spend in the previous quarter: Rs 70,000 in Q3 2026, then Rs 1 lakh per quarter.",
+      "before": null,
+      "after": "2 domestic lounge visits per quarter on Rs 70,000 (Q3'26 for Q4'26) then Rs 1 lakh per quarter spend",
+      "source_url": "https://www.americanexpress.com/in/credit-cards/platinum-travel-credit-card/",
+      "source_title": "American Express Platinum Travel Card",
+      "verified_on": "2026-11-30"
+    },
+    {
+      "id": "axis-select-milestone-exclusions-oct-2026",
+      "bank": "Axis Bank",
+      "cards": [
+        "Axis Bank SELECT"
+      ],
+      "card_slugs": [
+        "axis-bank-select-credit-card"
+      ],
+      "effective_date": "2026-10-01",
+      "announced_date": null,
+      "type": "milestone",
+      "direction": "worse",
+      "title": "SELECT: excluded categories no longer count toward Rs 3 lakh milestone",
+      "summary": "Spends on insurance, rent, fuel, education, utilities, wallet, gold, government and gift cards stop counting toward the Rs 3 lakh annual milestone for extra lounge visits and golf.",
+      "before": null,
+      "after": "Rs 3 lakh annual spend milestone counts only reward-earning categories",
+      "source_url": "https://campaign.axis.bank.in/generic/terms-and-conditions-select.pdf",
+      "source_title": "Revision of SELECT Credit Card Terms and Conditions",
+      "verified_on": "2026-11-30"
+    },
+    {
+      "id": "amex-reward-multiplier-ended-sep-2026",
+      "bank": "American Express",
+      "cards": [
+        "All Amex India cards"
+      ],
+      "card_slugs": [
+        null
+      ],
+      "effective_date": "2026-09-30",
+      "announced_date": null,
+      "type": "rewards",
+      "direction": "worse",
+      "title": "Reward Multiplier accelerated earn programme discontinued",
+      "summary": "Amex India shut the Reward Multiplier portal. Accelerated points on e-vouchers are offered through a third-party platform called ShopWise instead.",
+      "before": null,
+      "after": "Reward Multiplier discontinued",
+      "source_url": "https://www.americanexpress.com/in/benefits/rewards-program.html",
+      "source_title": "Rewards Program | Rewards Multiplier | AMEX India",
+      "verified_on": "2026-11-30"
+    },
+    {
+      "id": "idfc-club-vistara-card-closed-sep-2026",
+      "bank": "IDFC FIRST Bank",
+      "cards": [
+        "Club Vistara IDFC FIRST Credit Card"
+      ],
+      "card_slugs": [
+        null
+      ],
+      "effective_date": "2026-09-30",
+      "announced_date": null,
+      "type": "discontinued",
+      "direction": "worse",
+      "title": "Club Vistara IDFC FIRST card programme ends",
+      "summary": "The card stops working for transactions from 1 October 2026. Maharaja Points earned up to 30 September move to the linked Maharaja Club account.",
+      "before": null,
+      "after": "Programme ended 30 Sep 2026; no transactions from 1 Oct 2026",
+      "source_url": "https://www.idfcfirst.bank.in/content/dam/idfcfirstbank/pdf/Communication-for-Club-Vistara-Card-Closure-CS5.pdf",
+      "source_title": "Thank you for your Club Vistara journey",
+      "verified_on": "2026-11-30"
+    },
+    {
+      "id": "idfc-zero-forex-markup-sep-2026",
+      "bank": "IDFC FIRST Bank",
+      "cards": [
+        "All IDFC FIRST credit cards"
+      ],
+      "card_slugs": [
+        null
+      ],
+      "effective_date": "2026-09-09",
+      "announced_date": null,
+      "type": "improvement",
+      "direction": "better",
+      "title": "Zero forex markup on all IDFC FIRST credit cards",
+      "summary": "International transactions no longer carry a foreign exchange markup on any IDFC FIRST credit card.",
+      "before": null,
+      "after": "0% forex markup on international transactions",
+      "source_url": "https://www.idfcfirst.bank.in/content/dam/idfcfirstbank/pdf/credit-card/Credit-Card-Communication1-Sep-26.pdf",
+      "source_title": "Important update regarding your IDFC FIRST Bank Credit Card: Zero Forex Markup",
+      "verified_on": "2026-11-30"
+    },
+    {
+      "id": "hsbc-live-plus-revision-sep-2026",
+      "bank": "HSBC India",
+      "cards": [
+        "HSBC Live+"
+      ],
+      "card_slugs": [
+        "hsbc-live-plus-credit-card"
+      ],
+      "effective_date": "2026-09-01",
+      "announced_date": null,
+      "type": "other",
+      "direction": "neutral",
+      "title": "Live+: forex 1.99%, new international lounge visit, no cashback abroad",
+      "summary": "Live+ adds 1 international lounge visit and lowers forex markup to 1.99%. International spends stop earning 1.5% cashback and the 2 domestic visits are limited to one every 6 months.",
+      "before": null,
+      "after": "2 domestic lounge visits (1 per 6 months) + 1 international visit from 1 Sep 2026; forex markup 1.99%; no 1.5% cashback on international spends; 10% cashback up to Rs 1,200/month on dining, food delivery, grocery, shopping, utility",
+      "source_url": "https://www.hsbc.co.in/content/dam/hsbc/in/documents/credit-cards/live-plus-credit-card-services-guide.pdf",
+      "source_title": "HSBC Live+ Credit Card: Key Things You Should Know (services guide)",
+      "verified_on": "2026-11-30"
+    },
+    {
+      "id": "axis-dcc-markup-hike-aug-2026",
+      "bank": "Axis Bank",
+      "cards": [
+        "Most Axis credit cards"
+      ],
+      "card_slugs": [
+        null
+      ],
+      "effective_date": "2026-08-28",
+      "announced_date": null,
+      "type": "fee",
+      "direction": "worse",
+      "title": "DCC markup raised from 1.5% to 3.5%",
+      "summary": "Paying in rupees at a foreign merchant or on a foreign-registered Indian site now costs 3.5% instead of 1.5%.",
+      "before": "1.5% DCC markup",
+      "after": "3.5% DCC markup",
+      "source_url": "https://campaign.axis.bank.in/generic/terms-and-conditions-generic-all.pdf",
+      "source_title": "Revision of Axis Bank Credit Card Terms and Conditions",
+      "verified_on": "2026-11-30"
+    },
+    {
+      "id": "axis-late-fee-top-slab-aug-2026",
+      "bank": "Axis Bank",
+      "cards": [
+        "Most Axis credit cards"
+      ],
+      "card_slugs": [
+        null
+      ],
+      "effective_date": "2026-08-28",
+      "announced_date": null,
+      "type": "fee",
+      "direction": "worse",
+      "title": "Late fee for dues above Rs 50,000 set at Rs 1,300",
+      "summary": "Late fees below Rs 50,000 dues are unchanged. Dues above Rs 50,000 now attract Rs 1,300.",
+      "before": null,
+      "after": "<Rs 500 Nil; Rs 501-5,000 Rs 500; Rs 5,001-10,000 Rs 750; Rs 10,001-50,000 Rs 1,200; >Rs 50,000 Rs 1,300",
+      "source_url": "https://campaign.axis.bank.in/generic/terms-and-conditions-generic-all.pdf",
+      "source_title": "Revision of Axis Bank Credit Card Terms and Conditions",
+      "verified_on": "2026-11-30"
+    },
+    {
+      "id": "axis-tolls-no-rewards-aug-2026",
+      "bank": "Axis Bank",
+      "cards": [
+        "Most Axis credit cards"
+      ],
+      "card_slugs": [
+        null
+      ],
+      "effective_date": "2026-08-28",
+      "announced_date": null,
+      "type": "exclusion",
+      "direction": "worse",
+      "title": "No rewards on tolls, bridge and road fees",
+      "summary": "Spends on bridge fees, road fees and tolls no longer earn rewards or cashback. Gift cards move to their own excluded category.",
+      "before": null,
+      "after": "No rewards/cashback on bridge fees, road fees and tolls; gift cards classed as 'Gift Card' and stay excluded",
+      "source_url": "https://campaign.axis.bank.in/generic/terms-and-conditions-generic-all.pdf",
+      "source_title": "Revision of Axis Bank Credit Card Terms and Conditions",
+      "verified_on": "2026-11-30"
+    },
+    {
+      "id": "idfc-wealth-movie-bogo-spend-aug-2026",
+      "bank": "IDFC FIRST Bank",
+      "cards": [
+        "FIRST Wealth"
+      ],
+      "card_slugs": [
+        "idfc-first-wealth-credit-card"
+      ],
+      "effective_date": "2026-08-01",
+      "announced_date": null,
+      "type": "other",
+      "direction": "worse",
+      "title": "FIRST Wealth: buy-one-get-one movie offer now needs Rs 20,000 monthly spend",
+      "summary": "The movie offer in a month needs Rs 20,000 spend in the previous calendar month. The 10X earn threshold was removed at the same time.",
+      "before": null,
+      "after": "Rs 20,000 spend in previous calendar month required for BOGO movie benefit",
+      "source_url": "https://www.idfcfirst.bank.in/content/dam/idfcfirstbank/pdf/credit-card/FIRST-Wealth-Credit-Card-Communication-May-26.pdf",
+      "source_title": "Important update regarding your FIRST Wealth Credit Card",
+      "verified_on": "2026-11-30"
+    },
+    {
+      "id": "hdfc-infinia-smartbuy-voucher-cap-jul-2026",
+      "bank": "HDFC Bank",
+      "cards": [
+        "Infinia",
+        "Infinia Metal"
+      ],
+      "card_slugs": [
+        "hdfc-infinia-credit-card",
+        "hdfc-infinia-metal-edition-credit-card"
+      ],
+      "effective_date": "2026-07-01",
+      "announced_date": null,
+      "type": "rewards",
+      "direction": "worse",
+      "title": "SmartBuy brand vouchers capped at 3,000 accelerated points a month on Infinia",
+      "summary": "Accelerated points on GyFTR or Woohoo vouchers bought through SmartBuy are now limited to 3,000 a month. This sits inside the unchanged 15,000 overall SmartBuy cap.",
+      "before": null,
+      "after": "Brand vouchers via SmartBuy: max 3,000 accelerated RP per calendar month, within the 15,000 RP overall SmartBuy monthly cap",
+      "source_url": "https://www.hdfc.bank.in/content/dam/hdfcbankpws/in/en/personal-banking/discover-products/cards/credit-cards/infinia-credit-card/rewards-points-program-terms-and-conditions.pdf",
+      "source_title": "Infinia Rewards Points Program - Terms and Conditions",
+      "verified_on": "2026-11-30"
+    },
+    {
+      "id": "icici-adani-mmt-lounge-spend-jul-2026",
+      "bank": "ICICI Bank",
+      "cards": [
+        "Adani One ICICI Bank Signature",
+        "Adani One ICICI Bank Platinum",
+        "MakeMyTrip ICICI Bank Credit Card"
+      ],
+      "card_slugs": [
+        null,
+        null,
+        null
+      ],
+      "effective_date": "2026-07-01",
+      "announced_date": null,
+      "type": "lounge",
+      "direction": "worse",
+      "title": "Adani One and MakeMyTrip ICICI cards: lounge now needs Rs 75,000 quarterly spend",
+      "summary": "These cards were exempt from the Rs 75,000 spend rule until 30 June 2026. From July 2026 they need Rs 75,000 spend in the previous quarter.",
+      "before": "Exempt from the Rs 75,000 quarterly spend criterion (exemption valid till 30 Jun 2026)",
+      "after": "Rs 75,000 spend in a calendar quarter unlocks lounge in the next quarter",
+      "source_url": "https://www.icici.bank.in/managed-assets/docs/personal/cards/mitc_cc.pdf",
+      "source_title": "ICICI Bank Credit Card Most Important Terms and Conditions (MITC), last updated Nov 19th, 2026",
+      "verified_on": "2026-11-30"
+    },
+    {
+      "id": "idfc-select-10x-no-threshold-jun-2026",
+      "bank": "IDFC FIRST Bank",
+      "cards": [
+        "FIRST Select"
+      ],
+      "card_slugs": [
+        "idfc-first-select-credit-card"
+      ],
+      "effective_date": "2026-06-18",
+      "announced_date": null,
+      "type": "improvement",
+      "direction": "better",
+      "title": "FIRST Select: 10X points from the first rupee on dining, travel, international",
+      "summary": "The Rs 20,000 monthly spend needed to unlock 10X points is removed. Points are now earned only up to the credit limit per cycle.",
+      "before": "10X only after Rs 20,000 spend in a billing cycle",
+      "after": "10X from the first eligible dining, travel and international transaction; points only on spends up to credit limit per cycle",
+      "source_url": "https://www.idfcfirst.bank.in/content/dam/idfcfirstbank/pdf/credit-card/FIRST-Select-Credit-Card-Communication-May-26.pdf",
+      "source_title": "Important update regarding your FIRST Select Credit Card",
+      "verified_on": "2026-11-30"
+    },
+    {
+      "id": "indusind-fuel-transport-dcc-fees-jun-2026",
+      "bank": "IndusInd Bank",
+      "cards": [
+        "All cards (thresholds vary by variant)"
+      ],
+      "card_slugs": [
+        null
+      ],
+      "effective_date": "2026-06-15",
+      "announced_date": null,
+      "type": "fee",
+      "direction": "worse",
+      "title": "New transport fee, lower fuel fee threshold, DCC fee on some cards",
+      "summary": "Fuel fee now applies above Rs 30,000 or Rs 50,000 based on card. A 1% fee applies on transport spends above Rs 40,000, and DCC is 1% or 2%.",
+      "before": null,
+      "after": "Fuel 1% + GST above Rs 30,000 / Rs 50,000; transport 1% + GST above Rs 40,000; DCC 1% or 2% + GST; late fee and interest calculation revised",
+      "source_url": "https://www.indusind.bank.in/in/en/personal/credit-card-related/important-updates.html",
+      "source_title": "Important updates on IndusInd Bank Credit Cards",
+      "verified_on": "2026-11-30"
+    },
+    {
+      "id": "hdfc-diners-privilege-revision-may-2026",
+      "bank": "HDFC Bank",
+      "cards": [
+        "Diners Club Privilege"
+      ],
+      "card_slugs": [
+        null
+      ],
+      "effective_date": "2026-05-15",
+      "announced_date": null,
+      "type": "rewards",
+      "direction": "worse",
+      "title": "Diners Privilege: new earn rate, lounge now needs Rs 60,000 quarterly spend",
+      "summary": "From 15 May 2026 the card earns 4 points per Rs 200 and DCC markup is 1.75%. From the July 2026 quarter, lounge visits need Rs 60,000 spend in the previous quarter.",
+      "before": null,
+      "after": "4 RP per Rs 200 on eligible spends; lounge (2 domestic + 1 international per quarter) only on Rs 60,000+ spend in preceding quarter from 1 Jul 2026; DCC 1.75%; card reissue fee Rs 199",
+      "source_url": "https://www.hdfc.bank.in/content/dam/hdfcbankpws/in/en/pdf/common/Credit-Cards/Diners-Privilege-Product-Feature-Change.pdf",
+      "source_title": "Diners Privilege Product Feature Change",
+      "verified_on": "2026-11-30"
+    },
+    {
+      "id": "hdfc-regalia-gold-revision-may-2026",
+      "bank": "HDFC Bank",
+      "cards": [
+        "Regalia Gold"
+      ],
+      "card_slugs": [
+        "hdfc-regalia-gold-credit-card"
+      ],
+      "effective_date": "2026-05-15",
+      "announced_date": null,
+      "type": "lounge",
+      "direction": "worse",
+      "title": "Regalia Gold: domestic lounge now needs Rs 60,000 quarterly spend",
+      "summary": "From the July 2026 quarter, 3 domestic lounge visits need Rs 60,000 spend in the previous quarter. Earn rate is set at 5 points per Rs 200, and a new Boarding Edge benefit gives 2 travel perks a quarter.",
+      "before": null,
+      "after": "3 domestic lounge visits per quarter on Rs 60,000+ spend in preceding quarter (from 1 Jul 2026); 5 RP per Rs 200; Boarding Edge 2 benefits per quarter; DCC 1.75%; reissue fee Rs 199; 6 Priority Pass visits a year unchanged",
+      "source_url": "https://www.hdfc.bank.in/content/dam/hdfcbankpws/in/en/pdf/common/Credit-Cards/Regalia-Gold-Product-feature-change.pdf",
+      "source_title": "Regalia Gold Product feature change",
+      "verified_on": "2026-11-30"
+    },
+    {
+      "id": "hdfc-bizpower-upgrade-may-2026",
+      "bank": "HDFC Bank",
+      "cards": [
+        "BizPower"
+      ],
+      "card_slugs": [
+        "hdfc-bizpower-credit-card"
+      ],
+      "effective_date": "2026-05-15",
+      "announced_date": null,
+      "type": "improvement",
+      "direction": "better",
+      "title": "BizPower: higher 5X cap of 7,500 points and quarterly Rs 5,000 voucher",
+      "summary": "The 5X accelerated earn is now capped at 7,500 points a cycle once non-tax spends reach Rs 25,000. Lounge becomes milestone based and only the first 2 GST and 2 income tax payments per cycle earn points.",
+      "before": null,
+      "after": "5 RP per Rs 200 base; 5X up to 7,500 RP per cycle on Rs 25,000 non-tax spends; Rs 5,000 voucher on Rs 2.5 lakh quarterly spend; 2 domestic lounge visits per quarter on Rs 75,000 prior-quarter spend (from 1 Jul 2026); points on only first 2 IT and 2 GST payments per cycle",
+      "source_url": "https://www.hdfc.bank.in/content/dam/hdfcbankpws/in/en/pdf/common/Credit-Cards/BizPower-Product-Feature-change.pdf",
+      "source_title": "BizPower Product Feature change",
+      "verified_on": "2026-11-30"
+    },
+    {
+      "id": "rbl-patanjali-milestones-raised-may-2026",
+      "bank": "RBL Bank",
+      "cards": [
+        "Patanjali Vishisht",
+        "Patanjali Swarn"
+      ],
+      "card_slugs": [
+        "rbl-patanjali-vishisht-credit-card",
+        "rbl-patanjali-swarn-credit-card"
+      ],
+      "effective_date": "2026-05-10",
+      "announced_date": null,
+      "type": "milestone",
+      "direction": "worse",
+      "title": "Patanjali cards: milestone spends raised sharply",
+      "summary": "The annual spend for the Patanjali voucher and wellness stay rises nearly threefold. It applies to cards issued from 10 May 2026, and to older cards from their next anniversary.",
+      "before": "Rs 500 voucher: Rs 2.5 lakh incl. Rs 12,000 at Patanjali; wellness stay: Rs 4 lakh incl. Rs 15,000 at Patanjali",
+      "after": "Rs 500 voucher: Rs 7 lakh incl. Rs 1.5 lakh at Patanjali; wellness stay: Rs 10 lakh incl. Rs 2.5 lakh at Patanjali",
+      "source_url": "https://www.rbl.bank.in/personal-banking/cards/credit-cards/rbl-bank-patanjali-vishisht-credit-card",
+      "source_title": "RBL Bank Patanjali Vishisht Credit Card",
+      "verified_on": "2026-11-30"
+    },
+    {
+      "id": "sbi-late-payment-fee-small-dues-may-2026",
+      "bank": "SBI Card",
+      "cards": [
+        "All cards"
+      ],
+      "card_slugs": [
+        null
+      ],
+      "effective_date": "2026-05-01",
+      "announced_date": "2026-03-29",
+      "type": "fee",
+      "direction": "worse",
+      "title": "Late fee now charged on small dues from Rs 100",
+      "summary": "Dues of Rs 100 to Rs 500 that used to have no late fee now attract Rs 100. Dues of Rs 500 to Rs 1,000 now attract Rs 500 instead of Rs 400.",
+      "before": "Rs 0-500: Nil; Rs 500-1,000: Rs 400; higher slabs Rs 750 to Rs 1,300",
+      "after": "Rs 0-100: Nil; Rs 100-500: Rs 100; Rs 500-1,000: Rs 500; higher slabs unchanged",
+      "source_url": "https://www.sbicard.com/sbi-card-en/assets/docs/pdf/LPC.pdf",
+      "source_title": "Revision in Late Payment Charges (LPC)",
+      "verified_on": "2026-11-30"
+    },
+    {
+      "id": "sbi-bpcl-fee-waiver-threshold-may-2026",
+      "bank": "SBI Card",
+      "cards": [
+        "BPCL SBI Credit Card"
+      ],
+      "card_slugs": [
+        null
+      ],
+      "effective_date": "2026-05-01",
+      "announced_date": "2026-03-29",
+      "type": "fee",
+      "direction": "worse",
+      "title": "BPCL SBI annual fee waiver now needs Rs 1 lakh spend",
+      "summary": "The Rs 499 annual fee is reversed only on annual spend of Rs 1 lakh, double the earlier level.",
+      "before": "Rs 499 fee reversed on annual spend of Rs 50,000",
+      "after": "Rs 499 fee reversed on annual spend of Rs 1 lakh",
+      "source_url": "https://www.sbicard.com/en/customer-notices.page",
+      "source_title": "SBI Card Customer Notices",
+      "verified_on": "2026-11-30"
+    },
+    {
+      "id": "axis-airtel-cashback-cap-apr-2026",
+      "bank": "Axis Bank",
+      "cards": [
+        "Airtel Axis Bank Credit Card"
+      ],
+      "card_slugs": [
+        null
+      ],
+      "effective_date": "2026-04-12",
+      "announced_date": null,
+      "type": "rewards",
+      "direction": "neutral",
+      "title": "Airtel Axis: Airtel and utility cashback cap now tied to base cashback earned",
+      "summary": "The 25% Airtel and 10% utility cashback caps now depend on the 1% base cashback earned in the same cycle. Partner value back moved to Zomato, Blinkit and District.",
+      "before": null,
+      "after": "25% Airtel bill cashback capped at 2x base cashback; 10% utility cashback capped at 1x base cashback; 1% base cashback uncapped",
+      "source_url": "https://www.axis.bank.in/docs/default-source/default-document-library/credit-cards/terms-and-conditions-for-cashback-for-airtel-axis-bank-credit-card.pdf",
+      "source_title": "Cashback and Value back Terms & Conditions - Airtel Axis Bank Credit Card (effective from 12-April 2026)",
+      "verified_on": "2026-11-30"
+    },
+    {
+      "id": "au-lounge-spend-50k-apr-2026",
+      "bank": "AU Small Finance Bank",
+      "cards": [
+        "Zenith",
+        "Vetta",
+        "Xcite Ace",
+        "Xcite Ultra",
+        "SPONT",
+        "NOMO",
+        "ABC Pro"
+      ],
+      "card_slugs": [
+        "au-bank-zenith-credit-card",
+        "au-bank-vetta-credit-card",
+        "au-bank-xcite-ace-credit-card",
+        "au-bank-xcite-ultra-credit-card",
+        "au-bank-au-spont-credit-card",
+        "au-bank-au-nomo-credit-card",
+        "au-bank-abc-pro-credit-card"
+      ],
+      "effective_date": "2026-04-10",
+      "announced_date": null,
+      "type": "lounge",
+      "direction": "worse",
+      "title": "AU cards: lounge now needs Rs 50,000 spend in the previous quarter",
+      "summary": "The lounge spend rule rises to Rs 50,000 and now unlocks access only for the next quarter. The January 2025 rule was Rs 20,000 in the same quarter.",
+      "before": null,
+      "after": "Rs 50,000 spend in a calendar quarter unlocks lounge in the next quarter; primary cardholders only",
+      "source_url": "https://www.au.bank.in/pdf/zenith-credit-card/revision-of-usage-terms-and-conditions_jan_25-4.pdf",
+      "source_title": "Revision of AU Credit Card Usage Terms & Conditions (with effect from 10th April 2026)",
+      "verified_on": "2026-11-30"
+    },
+    {
+      "id": "indusind-lounge-spend-criteria-2026",
+      "bank": "IndusInd Bank",
+      "cards": [
+        "IndusInd credit cards with domestic lounge access"
+      ],
+      "card_slugs": [
+        null
+      ],
+      "effective_date": "2026-04-01",
+      "announced_date": null,
+      "type": "lounge",
+      "direction": "worse",
+      "title": "Domestic lounge access to need spends from the July 2026 quarter",
+      "summary": "Spend tracking starts on 1 April 2026 and lounge access from the July 2026 quarter depends on meeting the spend criteria.",
+      "before": null,
+      "after": "Spend criteria tracking from 1 Apr 2026 to unlock domestic lounge from Jul 2026 quarter",
+      "source_url": "https://www.indusind.bank.in/in/en/personal/credit-card-related/important-updates.html",
+      "source_title": "Important updates on IndusInd Bank Credit Cards",
+      "verified_on": "2026-11-30"
+    },
+    {
+      "id": "kotak-white-lounge-spend-apr-2026",
+      "bank": "Kotak Mahindra Bank",
+      "cards": [
+        "Kotak White"
+      ],
+      "card_slugs": [
+        "kotak-white-reserve-credit-card"
+      ],
+      "effective_date": "2026-04-01",
+      "announced_date": null,
+      "type": "lounge",
+      "direction": "worse",
+      "title": "Kotak White: lounge visits need Rs 1 lakh spend in the previous quarter",
+      "summary": "Two complimentary lounge visits in a quarter now unlock only after Rs 1 lakh spend in the previous quarter. Transport and education spends stop counting toward White Pass milestones.",
+      "before": null,
+      "after": "Rs 1,00,000 spend in a quarter unlocks 2 lounge visits next quarter; transport and education excluded from White Pass",
+      "source_url": "https://images.kotak.bank.in/bank/mailers/2026/files/WhiteFees&Charges.html",
+      "source_title": "Kotak White Credit Card: Important changes with effect from 1st April, 2026",
+      "verified_on": "2026-11-30"
+    },
+    {
+      "id": "sbi-cashback-card-cap-apr-2026",
+      "bank": "SBI Card",
+      "cards": [
+        "CASHBACK SBI Card"
+      ],
+      "card_slugs": [
+        null
+      ],
+      "effective_date": "2026-04-01",
+      "announced_date": "2026-02-27",
+      "type": "rewards",
+      "direction": "worse",
+      "title": "CASHBACK SBI Card: cashback capped at Rs 4,000 a cycle, gaming and tolls excluded",
+      "summary": "The card now pays up to Rs 2,000 on 5% online cashback and Rs 2,000 on 1% offline cashback per statement. Gaming, tolls and government payments no longer earn cashback.",
+      "before": null,
+      "after": "5% online up to Rs 2,000 + 1% offline up to Rs 2,000; max Rs 4,000 per statement cycle; no cashback on gaming (7993, 7994, 5816), tolls (4784), government (9222, 9311, 9402)",
+      "source_url": "https://www.sbicard.com/sbi-card-en/assets/docs/pdf/cashback-revised.pdf",
+      "source_title": "Revision in the benefits of CASHBACK SBI Card",
+      "verified_on": "2026-11-30"
+    },
+    {
+      "id": "sbi-statement-credit-redemption-cap-apr-2026",
+      "bank": "SBI Card",
+      "cards": [
+        "All eligible cards (except Air India SBI Signature, PhonePe SBI PURPLE and SELECT BLACK)"
+      ],
+      "card_slugs": [
+        null
+      ],
+      "effective_date": "2026-04-01",
+      "announced_date": null,
+      "type": "rewards",
+      "direction": "worse",
+      "title": "Points-to-statement-credit redemptions capped at 60,000 points a month",
+      "summary": "Reward points redeemed as statement credit are now limited to 60,000 a month, and only in multiples of 4,000 points.",
+      "before": null,
+      "after": "Max 60,000 Reward Points per month for statement credit; redemption only in multiples of 4,000 points",
+      "source_url": "https://www.sbicard.com/en/customer-notices.page",
+      "source_title": "SBI Card Customer Notices",
+      "verified_on": "2026-11-30"
+    },
+    {
+      "id": "yes-utility-fee-threshold-relaxed-apr-2026",
+      "bank": "YES BANK",
+      "cards": [
+        "YES Private",
+        "MARQUEE",
+        "RESERV",
+        "Other retail cards"
+      ],
+      "card_slugs": [
+        "yes-bank-yes-private-credit-card",
+        "yes-bank-marquee-credit-card",
+        "yes-bank-reserv-credit-card",
+        null
+      ],
+      "effective_date": "2026-04-01",
+      "announced_date": null,
+      "type": "improvement",
+      "direction": "better",
+      "title": "Utility fee now starts at a higher monthly spend",
+      "summary": "The monthly utility spend at which the 1% fee kicks in has been raised for all card tiers.",
+      "before": "YES Private Rs 50,000; MARQUEE/RESERV Rs 25,000; others Rs 15,000",
+      "after": "YES Private Rs 1,00,000; MARQUEE/RESERV Rs 50,000; others Rs 25,000",
+      "source_url": "https://www.yes.bank.in/sites/web/content/published/api/v1.1/assets/CONT00561FC890BF43B9994F085BBE92F778/native/mccfee.pdf",
+      "source_title": "Important update regarding your Credit Card charges (effective 1st April 2026)",
+      "verified_on": "2026-11-30"
+    },
+    {
+      "id": "yes-transport-fee-threshold-relaxed-apr-2026",
+      "bank": "YES BANK",
+      "cards": [
+        "YES Private",
+        "MARQUEE",
+        "RESERV",
+        "Other retail cards"
+      ],
+      "card_slugs": [
+        "yes-bank-yes-private-credit-card",
+        "yes-bank-marquee-credit-card",
+        "yes-bank-reserv-credit-card",
+        null
+      ],
+      "effective_date": "2026-04-01",
+      "announced_date": null,
+      "type": "improvement",
+      "direction": "better",
+      "title": "Toll and transport fee now starts at a higher monthly spend",
+      "summary": "The tolls and bridges fee is renamed Transportation fee and its monthly threshold is raised.",
+      "before": "YES Private/MARQUEE/RESERV Rs 50,000; others Rs 25,000",
+      "after": "YES Private/MARQUEE/RESERV Rs 75,000; others Rs 50,000",
+      "source_url": "https://www.yes.bank.in/sites/web/content/published/api/v1.1/assets/CONT00561FC890BF43B9994F085BBE92F778/native/mccfee.pdf",
+      "source_title": "Important update regarding your Credit Card charges (effective 1st April 2026)",
+      "verified_on": "2026-11-30"
+    },
+    {
+      "id": "sbi-etihad-cards-phased-out-2026",
+      "bank": "SBI Card",
+      "cards": [
+        "Etihad Guest SBI Credit Card",
+        "Etihad Guest Premier SBI Credit Card"
+      ],
+      "card_slugs": [
+        null,
+        null
+      ],
+      "effective_date": "2026-03-31",
+      "announced_date": null,
+      "type": "discontinued",
+      "direction": "neutral",
+      "title": "Etihad Guest SBI cards replaced by Miles SBI cards",
+      "summary": "From December 2025 Etihad Guest cards were replaced with Miles SBI and Miles SBI ELITE cards. Old cards stop working on activating the new card or on 31 March 2026, whichever is earlier.",
+      "before": null,
+      "after": "Etihad Guest SBI replaced by Miles SBI Card; Etihad Guest Premier replaced by Miles SBI Card ELITE; old cards deactivated by 31 Mar 2026",
+      "source_url": "https://www.sbicard.com/en/customer-notices.page",
+      "source_title": "SBI Card Customer Notices",
+      "verified_on": "2026-11-30"
+    },
+    {
+      "id": "icici-transport-reward-cap-feb-2026",
+      "bank": "ICICI Bank",
+      "cards": [
+        "Rubyx",
+        "Sapphiro",
+        "Emeralde",
+        "Emeralde Private",
+        "Platinum",
+        "HPCL",
+        "Coral",
+        "ManU",
+        "CSK",
+        "Expressions",
+        "Parakram",
+        "Secured Platinum"
+      ],
+      "card_slugs": [
+        "icici-rubyx-credit-card",
+        "icici-sapphiro-credit-card",
+        "icici-emeralde-credit-card",
+        "icici-emeralde-private-credit-card",
+        "icici-hpcl-platinum-credit-card",
+        "icici-hpcl-coral-credit-card",
+        "icici-coral-credit-card",
+        null,
+        null,
+        "icici-expressions-credit-card",
+        "icici-parakram-credit-card",
+        null
+      ],
+      "effective_date": "2026-02-01",
+      "announced_date": null,
+      "type": "rewards",
+      "direction": "worse",
+      "title": "Reward points on transport spends capped per statement",
+      "summary": "Only a fixed amount of transport spend per statement cycle earns reward points.",
+      "before": null,
+      "after": "Transport spends eligible for points per cycle: Rs 20,000 (Rubyx, Sapphiro, Emeralde, Emeralde Private); Rs 10,000 (Platinum, HPCL, Coral and others)",
+      "source_url": "https://www.icici.bank.in/managed-assets/docs/personal/cards/mitc_cc.pdf",
+      "source_title": "ICICI Bank Credit Card Most Important Terms and Conditions (MITC), last updated Nov 19th, 2026",
+      "verified_on": "2026-11-30"
+    },
+    {
+      "id": "icici-online-gaming-fee-jan-2026",
+      "bank": "ICICI Bank",
+      "cards": [
+        "All cards"
+      ],
+      "card_slugs": [
+        null
+      ],
+      "effective_date": "2026-01-15",
+      "announced_date": null,
+      "type": "fee",
+      "direction": "worse",
+      "title": "2% fee on skill gaming transactions",
+      "summary": "Every skill-based gaming transaction now attracts a 2% fee.",
+      "before": null,
+      "after": "2% of transaction amount on skill-based gaming (MCC 5816)",
+      "source_url": "https://www.icici.bank.in/managed-assets/docs/personal/cards/mitc_cc.pdf",
+      "source_title": "ICICI Bank Credit Card Most Important Terms and Conditions (MITC), last updated Nov 19th, 2026",
+      "verified_on": "2026-11-30"
+    },
+    {
+      "id": "icici-wallet-load-fee-jan-2026",
+      "bank": "ICICI Bank",
+      "cards": [
+        "All cards"
+      ],
+      "card_slugs": [
+        null
+      ],
+      "effective_date": "2026-01-15",
+      "announced_date": null,
+      "type": "fee",
+      "direction": "worse",
+      "title": "1% fee on wallet loads of Rs 5,000 or more",
+      "summary": "Each wallet load of Rs 5,000 or more now costs 1%.",
+      "before": null,
+      "after": "1% of transaction amount on wallet loads of Rs 5,000 or more (MCC 6540)",
+      "source_url": "https://www.icici.bank.in/managed-assets/docs/personal/cards/mitc_cc.pdf",
+      "source_title": "ICICI Bank Credit Card Most Important Terms and Conditions (MITC), last updated Nov 19th, 2026",
+      "verified_on": "2026-11-30"
+    },
+    {
+      "id": "icici-transport-fee-jan-2026",
+      "bank": "ICICI Bank",
+      "cards": [
+        "All cards"
+      ],
+      "card_slugs": [
+        null
+      ],
+      "effective_date": "2026-01-15",
+      "announced_date": null,
+      "type": "fee",
+      "direction": "worse",
+      "title": "1% fee on transport spends above Rs 50,000",
+      "summary": "Transactions above Rs 50,000 in the transportation category, such as railways and tolls, now attract 1%.",
+      "before": null,
+      "after": "1% on transactions above Rs 50,000 under Transportation (MCC 4111, 4112, 4784, 4131)",
+      "source_url": "https://www.icici.bank.in/managed-assets/docs/personal/cards/mitc_cc.pdf",
+      "source_title": "ICICI Bank Credit Card Most Important Terms and Conditions (MITC), last updated Nov 19th, 2026",
+      "verified_on": "2026-11-30"
+    },
+    {
+      "id": "icici-branch-cash-payment-fee-jan-2026",
+      "bank": "ICICI Bank",
+      "cards": [
+        "All cards"
+      ],
+      "card_slugs": [
+        null
+      ],
+      "effective_date": "2026-01-15",
+      "announced_date": null,
+      "type": "fee",
+      "direction": "worse",
+      "title": "Fee for paying the card bill in cash at a branch raised to Rs 150",
+      "summary": "Cash payments of the card bill at ICICI branches now cost Rs 150 each.",
+      "before": "Rs 100 per payment transaction",
+      "after": "Rs 150 per payment transaction",
+      "source_url": "https://www.icici.bank.in/managed-assets/docs/personal/cards/mitc_cc.pdf",
+      "source_title": "ICICI Bank Credit Card Most Important Terms and Conditions (MITC), last updated Nov 19th, 2026",
+      "verified_on": "2026-11-30"
+    },
+    {
+      "id": "icici-emirates-skywards-miles-cut-jan-2026",
+      "bank": "ICICI Bank",
+      "cards": [
+        "Emirates Skywards ICICI Bank Emeralde",
+        "Emirates Skywards ICICI Bank Sapphiro"
+      ],
+      "card_slugs": [
+        null,
+        null
+      ],
+      "effective_date": "2026-01-15",
+      "announced_date": null,
+      "type": "rewards",
+      "direction": "worse",
+      "title": "Emirates Skywards ICICI cards earn fewer miles, more exclusions",
+      "summary": "Base miles drop on both cards, and insurance, utility, government and education payments stop earning miles.",
+      "before": "Emeralde: 2.5 Skywards Miles per Rs 100; Sapphiro: 2 Miles per Rs 100",
+      "after": "Emeralde: 2 Miles per Rs 100; Sapphiro: 1.5 Miles per Rs 100; no miles on insurance, utility, government, education",
+      "source_url": "https://www.icici.bank.in/managed-assets/docs/personal/cards/mitc_cc.pdf",
+      "source_title": "ICICI Bank Credit Card Most Important Terms and Conditions (MITC), last updated Nov 19th, 2026",
+      "verified_on": "2026-11-30"
+    },
+    {
+      "id": "icici-bookmyshow-spend-gate-jan-2026",
+      "bank": "ICICI Bank",
+      "cards": [
+        "Emeralde",
+        "Sapphiro",
+        "Rubyx",
+        "Coral",
+        "MakeMyTrip",
+        "HPCL",
+        "Adani One",
+        "Parakram",
+        "Expressions",
+        "CSK",
+        "Manchester United",
+        "Emirates Skywards cards"
+      ],
+      "card_slugs": [
+        "icici-emeralde-credit-card",
+        "icici-sapphiro-credit-card",
+        "icici-rubyx-credit-card",
+        "icici-coral-credit-card",
+        "icici-makemytrip-credit-card",
+        "icici-hpcl-coral-credit-card",
+        "icici-adani-one-platinum-credit-card",
+        "icici-parakram-credit-card",
+        "icici-expressions-credit-card",
+        null,
+        "icici-manchester-united-platinum-credit-card",
+        "icici-emirates-skywards-sapphiro-credit-card"
+      ],
+      "effective_date": "2026-01-15",
+      "announced_date": null,
+      "type": "other",
+      "direction": "worse",
+      "title": "BookMyShow offer now needs Rs 25,000 spend in the previous quarter",
+      "summary": "To use the BookMyShow offer in a quarter, cardholders must spend Rs 25,000 in the preceding quarter. The offer ends on the Secured Platinum card from 1 February 2026.",
+      "before": null,
+      "after": "BookMyShow benefit only on Rs 25,000+ spend in preceding quarter",
+      "source_url": "https://www.icici.bank.in/managed-assets/docs/personal/cards/mitc_cc.pdf",
+      "source_title": "ICICI Bank Credit Card Most Important Terms and Conditions (MITC), last updated Nov 19th, 2026",
+      "verified_on": "2026-11-30"
+    },
+    {
+      "id": "yes-railway-fuel-toll-fees-jan-2026",
+      "bank": "YES BANK",
+      "cards": [
+        "All YES Bank credit cards"
+      ],
+      "card_slugs": [
+        null
+      ],
+      "effective_date": "2026-01-15",
+      "announced_date": null,
+      "type": "fee",
+      "direction": "worse",
+      "title": "New 1% fees on railway, fuel and toll spends above limits",
+      "summary": "Railway tickets above Rs 30,000 a transaction or Rs 80,000 a month, and fuel or tolls above Rs 10,000 a transaction or the monthly limit, now attract 1%.",
+      "before": null,
+      "after": "1% fee: railways > Rs 30,000 per txn or > Rs 80,000/month; fuel and tolls > Rs 10,000 per txn or > Rs 50,000 (Private/Marquee/Reserv) / Rs 25,000 (others) per month; capped Rs 5,000 per txn",
+      "source_url": "https://www.yes.bank.in/sites/web/content/published/api/v1.1/assets/CONT359F82979C8341DBA4AC6F65FF98849A/native/passengerrailwayssms.pdf",
+      "source_title": "Important update regarding your Credit Card charges (effective 15th January 2026)",
+      "verified_on": "2026-11-30"
+    },
+    {
+      "id": "sbi-domestic-lounge-list-revised-jan-2026",
+      "bank": "SBI Card",
+      "cards": [
+        "Select SBI cards incl. SBI Card PRIME",
+        "SBI Card MILES PRIME",
+        "Reliance SBI Card PRIME",
+        "Paytm SBI Card SELECT",
+        "PhonePe SBI Card SELECT",
+        "BPCL SBI Card OCTANE"
+      ],
+      "card_slugs": [
+        null,
+        "sbi-miles-prime-credit-card",
+        null,
+        null,
+        null,
+        null
+      ],
+      "effective_date": "2026-01-10",
+      "announced_date": "2025-12-09",
+      "type": "lounge",
+      "direction": "worse",
+      "title": "Domestic lounge access limited to a fixed list of lounges on select SBI cards",
+      "summary": "For the listed cards, free domestic lounge visits now work only at a named set of lounges. Set A cards get 16 lounges in 8 cities. Other cards are unchanged.",
+      "before": null,
+      "after": "Set A cards: 16 listed lounges across 8 cities; Set B cards: about 30 listed lounges",
+      "source_url": "https://www.sbicard.com/sbi-card-en/assets/docs/pdf/loungebenefits.pdf",
+      "source_title": "Domestic Airport Lounge Access Program (w.e.f. 10 Jan'26)",
+      "verified_on": "2026-11-30"
+    },
+    {
+      "id": "rbl-fastag-toll-fee-jan-2026",
+      "bank": "RBL Bank",
+      "cards": [
+        "All RBL credit cards"
+      ],
+      "card_slugs": [
+        null
+      ],
+      "effective_date": "2026-01-07",
+      "announced_date": null,
+      "type": "fee",
+      "direction": "worse",
+      "title": "1% fee on FASTag loads and toll payments above Rs 10,000",
+      "summary": "Each FASTag loading or toll payment above Rs 10,000 now attracts a 1% fee.",
+      "before": null,
+      "after": "1% on FASTag/toll transactions above Rs 10,000 per transaction (MCC 4784, 4111, 4131)",
+      "source_url": "https://webassets.rbl.bank.in/document/html/credit-card/mitc.html",
+      "source_title": "RBL Bank Credit Card MITC cum Key Fact Statement (RBL-CC-MITC-V2-13-08-2026)",
+      "verified_on": "2026-11-30"
+    },
+    {
+      "id": "indusind-air-accident-cover-removed-dec-2025",
+      "bank": "IndusInd Bank",
+      "cards": [
+        "All cards"
+      ],
+      "card_slugs": [
+        null
+      ],
+      "effective_date": "2025-12-21",
+      "announced_date": null,
+      "type": "other",
+      "direction": "worse",
+      "title": "Air accident insurance removed on IndusInd credit cards",
+      "summary": "The air accident insurance feature on IndusInd credit cards is discontinued.",
+      "before": null,
+      "after": "Discontinued",
+      "source_url": "https://www.indusind.bank.in/in/en/personal/credit-card-related/important-updates.html",
+      "source_title": "Important updates on IndusInd Bank Credit Cards",
+      "verified_on": "2026-11-30"
+    },
+    {
+      "id": "sbi-ola-money-card-discontinued-dec-2025",
+      "bank": "SBI Card",
+      "cards": [
+        "OLA Money SBI Credit Card"
+      ],
+      "card_slugs": [
+        null
+      ],
+      "effective_date": "2025-12-08",
+      "announced_date": null,
+      "type": "discontinued",
+      "direction": "neutral",
+      "title": "OLA Money SBI Credit Card no longer issued",
+      "summary": "SBI Card stopped issuing new OLA Money SBI credit cards.",
+      "before": null,
+      "after": "Issuance discontinued",
+      "source_url": "https://www.sbicard.com/en/customer-notices.page",
+      "source_title": "SBI Card Customer Notices",
+      "verified_on": "2026-11-30"
+    },
+    {
+      "id": "sbi-education-third-party-fee-nov-2025",
+      "bank": "SBI Card",
+      "cards": [
+        "All cards"
+      ],
+      "card_slugs": [
+        null
+      ],
+      "effective_date": "2025-11-01",
+      "announced_date": "2025-09-29",
+      "type": "fee",
+      "direction": "worse",
+      "title": "1% fee on school and college fees paid through third-party apps",
+      "summary": "Education payments made through apps like CRED or PhonePe now cost 1%. Paying directly on the school or college website or POS machine stays free.",
+      "before": null,
+      "after": "1% of transaction amount on education payments via third-party apps",
+      "source_url": "https://www.sbicard.com/en/customer-notices.page",
+      "source_title": "SBI Card Customer Notices",
+      "verified_on": "2026-11-30"
+    },
+    {
+      "id": "sbi-wallet-load-fee-nov-2025",
+      "bank": "SBI Card",
+      "cards": [
+        "All cards"
+      ],
+      "card_slugs": [
+        null
+      ],
+      "effective_date": "2025-11-01",
+      "announced_date": "2025-09-29",
+      "type": "fee",
+      "direction": "worse",
+      "title": "1% fee on every wallet load above Rs 1,000",
+      "summary": "Each wallet load transaction above Rs 1,000 now attracts a 1% fee.",
+      "before": null,
+      "after": "1% of transaction amount on every wallet load above Rs 1,000",
+      "source_url": "https://www.sbicard.com/en/customer-notices.page",
+      "source_title": "SBI Card Customer Notices",
+      "verified_on": "2026-11-30"
+    },
+    {
+      "id": "sbi-cheque-payment-fee-sep-2025",
+      "bank": "SBI Card",
+      "cards": [
+        "All cards"
+      ],
+      "card_slugs": [
+        null
+      ],
+      "effective_date": "2025-09-15",
+      "announced_date": null,
+      "type": "fee",
+      "direction": "worse",
+      "title": "Rs 200 fee for paying the card bill by cheque",
+      "summary": "Paying the card bill by cheque now costs Rs 200. UPI, BBPS, NEFT and other digital payments stay free.",
+      "before": null,
+      "after": "Cheque Processing Fee of Rs 200 on payments made by cheque",
+      "source_url": "https://www.sbicard.com/en/customer-notices.page",
+      "source_title": "SBI Card Customer Notices",
+      "verified_on": "2026-11-30"
+    },
+    {
+      "id": "sbi-lifestyle-gaming-govt-no-rewards-sep-2025",
+      "bank": "SBI Card",
+      "cards": [
+        "Lifestyle Home Centre SBI Card",
+        "Spar SBI Card",
+        "Max SBI Card",
+        "and their SELECT and PRIME variants"
+      ],
+      "card_slugs": [
+        null,
+        null,
+        null,
+        null
+      ],
+      "effective_date": "2025-09-01",
+      "announced_date": "2025-08-01",
+      "type": "exclusion",
+      "direction": "worse",
+      "title": "No reward points on gaming and government spends for Lifestyle, Spar, Max cards",
+      "summary": "Spends on digital gaming platforms and government-related transactions stop earning reward points on these co-branded cards.",
+      "before": null,
+      "after": "No Reward Points on digital gaming platforms/merchants and government-related transactions",
+      "source_url": "https://www.sbicard.com/en/customer-notices.page",
+      "source_title": "SBI Card Customer Notices",
+      "verified_on": "2026-11-30"
+    },
+    {
+      "id": "sbi-air-accident-cover-removed-jul-2025",
+      "bank": "SBI Card",
+      "cards": [
+        "SBI Card Elite",
+        "SBI Card Miles Elite",
+        "SBI Card Miles Prime",
+        "SBI Card Prime",
+        "SBI Card Pulse"
+      ],
+      "card_slugs": [
+        "sbi-elite-credit-card",
+        "sbi-miles-elite-credit-card",
+        "sbi-miles-prime-credit-card",
+        "sbi-prime-credit-card",
+        "sbi-pulse-credit-card"
+      ],
+      "effective_date": "2025-07-15",
+      "announced_date": null,
+      "type": "other",
+      "direction": "worse",
+      "title": "Free air accident insurance removed on Elite, Miles, Prime and Pulse cards",
+      "summary": "SBI Card stopped the complimentary air accident cover on its premium cards. Partner-bank versions lost it from 11 August 2025.",
+      "before": "Complimentary air accident cover: Rs 1 crore (Elite, Miles Elite, Miles Prime); Rs 50 lakh (Prime, Pulse)",
+      "after": "Discontinued",
+      "source_url": "https://www.sbicard.com/en/customer-notices.page",
+      "source_title": "SBI Card Customer Notices",
+      "verified_on": "2026-11-30"
+    },
+    {
+      "id": "sbi-mad-calculation-jul-2025",
+      "bank": "SBI Card",
+      "cards": [
+        "All cards"
+      ],
+      "card_slugs": [
+        null
+      ],
+      "effective_date": "2025-07-15",
+      "announced_date": null,
+      "type": "other",
+      "direction": "worse",
+      "title": "Minimum amount due now includes all fees, interest and EMIs in full",
+      "summary": "The minimum amount due now covers 100% of GST, EMI, fees and finance charges plus 2% of the rest, so the minimum payment can be higher.",
+      "before": null,
+      "after": "MAD = 100% GST + 100% EMI + 100% fees/charges + 100% finance charges + overlimit + 2% of remaining balance",
+      "source_url": "https://www.sbicard.com/en/customer-notices.page",
+      "source_title": "SBI Card Customer Notices",
+      "verified_on": "2026-11-30"
+    },
+    {
+      "id": "hdfc-online-gaming-fee-jul-2025",
+      "bank": "HDFC Bank",
+      "cards": [
+        "All cards"
+      ],
+      "card_slugs": [
+        null
+      ],
+      "effective_date": "2025-07-01",
+      "announced_date": null,
+      "type": "fee",
+      "direction": "worse",
+      "title": "1% fee on online skill gaming spends above Rs 10,000 a month",
+      "summary": "Spending more than Rs 10,000 a month on skill gaming apps like Dream11 or MPL now costs 1% on the whole month's gaming spend. These spends also earn no reward points.",
+      "before": null,
+      "after": "1% on entire monthly skill gaming spend (MCC 5816) if it exceeds Rs 10,000; capped at Rs 4,999 a month; no reward points",
+      "source_url": "https://v.hdfc.bank.in/htdocs/common/sms-communication.html",
+      "source_title": "Important Update: Revisions to Your HDFC Bank Credit Card Charges (Effective July 1, 2025)",
+      "verified_on": "2026-11-30"
+    },
+    {
+      "id": "hdfc-wallet-load-fee-jul-2025",
+      "bank": "HDFC Bank",
+      "cards": [
+        "All cards"
+      ],
+      "card_slugs": [
+        null
+      ],
+      "effective_date": "2025-07-01",
+      "announced_date": null,
+      "type": "fee",
+      "direction": "worse",
+      "title": "1% fee on wallet loads above Rs 10,000 a month",
+      "summary": "Loading Paytm, Mobikwik, Freecharge or Ola Money wallets with more than Rs 10,000 a month attracts 1% on the whole month's wallet loads.",
+      "before": null,
+      "after": "1% on entire monthly wallet load spend (MCC 6540) if it exceeds Rs 10,000; capped at Rs 4,999 a month",
+      "source_url": "https://v.hdfc.bank.in/htdocs/common/sms-communication.html",
+      "source_title": "Important Update: Revisions to Your HDFC Bank Credit Card Charges (Effective July 1, 2025)",
+      "verified_on": "2026-11-30"
+    },
+    {
+      "id": "hdfc-utility-fee-jul-2025",
+      "bank": "HDFC Bank",
+      "cards": [
+        "All cards"
+      ],
+      "card_slugs": [
+        null
+      ],
+      "effective_date": "2025-07-01",
+      "announced_date": null,
+      "type": "fee",
+      "direction": "worse",
+      "title": "1% fee on utility bills above Rs 50,000 a month (Rs 75,000 on business cards)",
+      "summary": "Utility spends above the monthly threshold now attract 1% on the whole month's utility spend. Insurance is not treated as utility.",
+      "before": null,
+      "after": "1% on entire monthly utility spend (MCC 4900) above Rs 50,000 (consumer) or Rs 75,000 (business); capped at Rs 4,999 a month",
+      "source_url": "https://v.hdfc.bank.in/htdocs/common/sms-communication.html",
+      "source_title": "Important Update: Revisions to Your HDFC Bank Credit Card Charges (Effective July 1, 2025)",
+      "verified_on": "2026-11-30"
+    },
+    {
+      "id": "hdfc-rent-fuel-education-fee-cap-jul-2025",
+      "bank": "HDFC Bank",
+      "cards": [
+        "All cards"
+      ],
+      "card_slugs": [
+        null
+      ],
+      "effective_date": "2025-07-01",
+      "announced_date": null,
+      "type": "fee",
+      "direction": "worse",
+      "title": "Per-transaction cap on rent, fuel and education fees set at Rs 4,999",
+      "summary": "The existing 1% fee on rent, on fuel above Rs 15,000 or Rs 30,000 per transaction, and on education via third-party apps now has a maximum of Rs 4,999 per transaction.",
+      "before": null,
+      "after": "1% fee continues; maximum charge Rs 4,999 per transaction for rent, fuel and education",
+      "source_url": "https://v.hdfc.bank.in/htdocs/common/sms-communication.html",
+      "source_title": "Important Update: Revisions to Your HDFC Bank Credit Card Charges (Effective July 1, 2025)",
+      "verified_on": "2026-11-30"
+    },
+    {
+      "id": "hdfc-insurance-reward-cap-jul-2025",
+      "bank": "HDFC Bank",
+      "cards": [
+        "Infinia",
+        "Infinia Metal",
+        "Diners Club Black",
+        "Diners Club Black Metal",
+        "Biz Black Metal",
+        "Other cards"
+      ],
+      "card_slugs": [
+        "hdfc-infinia-credit-card",
+        "hdfc-infinia-metal-edition-credit-card",
+        null,
+        null,
+        null,
+        null
+      ],
+      "effective_date": "2025-07-01",
+      "announced_date": null,
+      "type": "rewards",
+      "direction": "worse",
+      "title": "Monthly cap on reward points from insurance payments",
+      "summary": "Insurance payments still earn reward points but now up to a monthly limit that depends on the card. Marriott Bonvoy cards have no cap.",
+      "before": null,
+      "after": "Insurance RP cap per month: Infinia/Infinia Metal 10,000; Diners Black/Black Metal/Biz Black Metal 5,000; most other cards 2,000",
+      "source_url": "https://v.hdfc.bank.in/htdocs/common/sms-communication.html",
+      "source_title": "Important Update: Revisions to Your HDFC Bank Credit Card Charges (Effective July 1, 2025)",
+      "verified_on": "2026-11-30"
+    },
+    {
+      "id": "kotak-privy-interest-hike-jun-2025",
+      "bank": "Kotak Mahindra Bank",
+      "cards": [
+        "Kotak Privy League Signature"
+      ],
+      "card_slugs": [
+        "kotak-privy-league-signature-credit-card-free-variant"
+      ],
+      "effective_date": "2025-06-01",
+      "announced_date": null,
+      "type": "fee",
+      "direction": "worse",
+      "title": "Privy League Signature: interest rate up from 2.49% to 3.5% a month",
+      "summary": "The monthly finance charge on revolving balances rises sharply.",
+      "before": "2.49% per month",
+      "after": "3.5% per month",
+      "source_url": "https://images.kotak.com/bank/mailers/2025/files/KotakPrivyLeagueSignatureCC010625.pdf",
+      "source_title": "Important changes with effect from June 01, 2025: Kotak Privy League Signature Credit Card",
+      "verified_on": "2026-11-30"
+    },
+    {
+      "id": "kotak-privy-cash-redemption-cut-jun-2025",
+      "bank": "Kotak Mahindra Bank",
+      "cards": [
+        "Kotak Privy League Signature"
+      ],
+      "card_slugs": [
+        "kotak-privy-league-signature-credit-card-free-variant"
+      ],
+      "effective_date": "2025-06-01",
+      "announced_date": null,
+      "type": "rewards",
+      "direction": "worse",
+      "title": "Privy League Signature: cash value of points cut from Rs 0.25 to Rs 0.20",
+      "summary": "Each reward point is worth less when redeemed for cash, and at least 2,000 points are needed to redeem.",
+      "before": "Rs 0.25 per reward point",
+      "after": "Rs 0.20 per reward point; minimum 2,000 points",
+      "source_url": "https://images.kotak.com/bank/mailers/2025/files/KotakPrivyLeagueSignatureCC010625.pdf",
+      "source_title": "Important changes with effect from June 01, 2025: Kotak Privy League Signature Credit Card",
+      "verified_on": "2026-11-30"
+    },
+    {
+      "id": "kotak-privy-category-reward-caps-jun-2025",
+      "bank": "Kotak Mahindra Bank",
+      "cards": [
+        "Kotak Privy League Signature"
+      ],
+      "card_slugs": [
+        "kotak-privy-league-signature-credit-card-free-variant"
+      ],
+      "effective_date": "2025-06-01",
+      "announced_date": null,
+      "type": "rewards",
+      "direction": "worse",
+      "title": "Privy League Signature: reward caps on education, insurance, utility, gaming, wallet",
+      "summary": "Points are earned only up to set limits per statement on these categories. Rent earns no points, and these categories do not count toward milestones.",
+      "before": null,
+      "after": "Points only up to: education and insurance Rs 1,00,000; utility and government Rs 75,000; gaming Rs 15,000; wallet Rs 10,000 per cycle; no points on rent",
+      "source_url": "https://images.kotak.com/bank/mailers/2025/files/KotakPrivyLeagueSignatureCC010625.pdf",
+      "source_title": "Important changes with effect from June 01, 2025: Kotak Privy League Signature Credit Card",
+      "verified_on": "2026-11-30"
+    },
+    {
+      "id": "kotak-privy-transaction-fees-jun-2025",
+      "bank": "Kotak Mahindra Bank",
+      "cards": [
+        "Kotak Privy League Signature"
+      ],
+      "card_slugs": [
+        "kotak-privy-league-signature-credit-card-free-variant"
+      ],
+      "effective_date": "2025-06-01",
+      "announced_date": null,
+      "type": "fee",
+      "direction": "worse",
+      "title": "Privy League Signature: 1% fees on utility, fuel, wallet, gaming, education",
+      "summary": "A 1% fee applies when monthly spends cross set limits, and on education payments via third-party apps. A 2% auto-debit failure fee is also added.",
+      "before": null,
+      "after": "1% on utility > Rs 75,000, fuel > Rs 50,000, wallet and gaming > Rs 10,000 per cycle, education via third-party apps; auto-debit failure 2% (min Rs 450, max Rs 5,000)",
+      "source_url": "https://images.kotak.com/bank/mailers/2025/files/KotakPrivyLeagueSignatureCC010625.pdf",
+      "source_title": "Important changes with effect from June 01, 2025: Kotak Privy League Signature Credit Card",
+      "verified_on": "2026-11-30"
+    },
+    {
+      "id": "indusind-fuel-fee-may-2025",
+      "bank": "IndusInd Bank",
+      "cards": [
+        "All cards"
+      ],
+      "card_slugs": [
+        null
+      ],
+      "effective_date": "2025-05-04",
+      "announced_date": null,
+      "type": "fee",
+      "direction": "worse",
+      "title": "1% fee on fuel spends above Rs 50,000 a cycle",
+      "summary": "Cumulative fuel spends above Rs 50,000 in a statement cycle now attract a 1% fee plus GST.",
+      "before": null,
+      "after": "1% + GST on cumulative fuel spends above Rs 50,000 per statement cycle",
+      "source_url": "https://www.indusind.bank.in/in/en/personal/credit-card-related/important-updates.html",
+      "source_title": "Important updates on IndusInd Bank Credit Cards",
+      "verified_on": "2026-11-30"
+    },
+    {
+      "id": "sbi-simplyclick-swiggy-cut-apr-2025",
+      "bank": "SBI Card",
+      "cards": [
+        "SimplyCLICK SBI Card"
+      ],
+      "card_slugs": [
+        null
+      ],
+      "effective_date": "2025-04-01",
+      "announced_date": null,
+      "type": "rewards",
+      "direction": "worse",
+      "title": "SimplyCLICK: Swiggy rewards cut from 10X to 5X",
+      "summary": "Online Swiggy spends on SimplyCLICK now earn 5X reward points instead of 10X. Other 10X partners like Myntra and BookMyShow are unchanged.",
+      "before": "10X Reward Points on online Swiggy spends",
+      "after": "5X Reward Points on online Swiggy spends",
+      "source_url": "https://www.sbicard.com/en/customer-notices.page",
+      "source_title": "SBI Card Customer Notices",
+      "verified_on": "2026-11-30"
+    },
+    {
+      "id": "sbi-club-vistara-benefits-end-apr-2025",
+      "bank": "SBI Card",
+      "cards": [
+        "Club Vistara SBI Card",
+        "Club Vistara SBI Card PRIME"
+      ],
+      "card_slugs": [
+        null,
+        null
+      ],
+      "effective_date": "2025-04-01",
+      "announced_date": null,
+      "type": "milestone",
+      "direction": "worse",
+      "title": "Club Vistara SBI cards lose renewal and milestone ticket vouchers",
+      "summary": "For cards renewing after 1 April 2025, the renewal and milestone flight vouchers are discontinued after the Vistara and Air India merger. The renewal fee is waived for these renewals.",
+      "before": "Club Vistara SBI: 1 Economy voucher on renewal plus 1 each at Rs 1.25L, 2.5L, 5L annual spend. PRIME: 1 Premium Economy voucher on renewal plus 1 each at Rs 1.5L, 3L, 4.5L, 8L",
+      "after": "Renewal and milestone vouchers discontinued; renewal fee (Rs 1,499 / Rs 2,999) waived for affected renewals",
+      "source_url": "https://www.sbicard.com/en/customer-notices.page",
+      "source_title": "SBI Card Customer Notices",
+      "verified_on": "2026-11-30"
+    },
+    {
+      "id": "sbi-air-india-platinum-cut-mar-2025",
+      "bank": "SBI Card",
+      "cards": [
+        "Air India SBI Platinum Credit Card"
+      ],
+      "card_slugs": [
+        null
+      ],
+      "effective_date": "2025-03-31",
+      "announced_date": null,
+      "type": "rewards",
+      "direction": "worse",
+      "title": "Air India SBI Platinum: ticket rewards cut from 15 to 5 points per Rs 100",
+      "summary": "Air India tickets bought by the primary cardholder on the Air India website or app now earn far fewer points.",
+      "before": "15 Reward Points per Rs 100 on Air India tickets",
+      "after": "5 Reward Points per Rs 100 on Air India tickets",
+      "source_url": "https://www.sbicard.com/en/customer-notices.page",
+      "source_title": "SBI Card Customer Notices",
+      "verified_on": "2026-11-30"
+    },
+    {
+      "id": "sbi-air-india-signature-cut-mar-2025",
+      "bank": "SBI Card",
+      "cards": [
+        "Air India SBI Signature Credit Card"
+      ],
+      "card_slugs": [
+        null
+      ],
+      "effective_date": "2025-03-31",
+      "announced_date": null,
+      "type": "rewards",
+      "direction": "worse",
+      "title": "Air India SBI Signature: ticket rewards cut from 30 to 10 points per Rs 100",
+      "summary": "Air India tickets bought by the primary cardholder on the Air India website or app now earn one third of the earlier points.",
+      "before": "30 Reward Points per Rs 100 on Air India tickets",
+      "after": "10 Reward Points per Rs 100 on Air India tickets",
+      "source_url": "https://www.sbicard.com/en/customer-notices.page",
+      "source_title": "SBI Card Customer Notices",
+      "verified_on": "2026-11-30"
+    },
+    {
+      "id": "rbl-platinum-advantage-mad-cut-mar-2025",
+      "bank": "RBL Bank",
+      "cards": [
+        "Platinum Advantage"
+      ],
+      "card_slugs": [
+        "rbl-platinum-advantage-credit-card"
+      ],
+      "effective_date": "2025-03-16",
+      "announced_date": null,
+      "type": "improvement",
+      "direction": "better",
+      "title": "Platinum Advantage: minimum amount due cut from 20% to 5%",
+      "summary": "The minimum payment on the Platinum Advantage card is now 5% of total dues instead of 20%.",
+      "before": "MAD 20% of total amount due",
+      "after": "MAD 5% of total amount due",
+      "source_url": "https://webassets.rbl.bank.in/document/html/credit-card/mitc.html",
+      "source_title": "RBL Bank Credit Card MITC cum Key Fact Statement (RBL-CC-MITC-V2-13-08-2026)",
+      "verified_on": "2026-11-30"
+    },
+    {
+      "id": "indusind-pinnacle-indulge-intl-lounge-mar-2025",
+      "bank": "IndusInd Bank",
+      "cards": [
+        "Pinnacle",
+        "Indulge"
+      ],
+      "card_slugs": [
+        "indusind-pinnacle-credit-card",
+        "indusind-indulge-credit-card"
+      ],
+      "effective_date": "2025-03-13",
+      "announced_date": null,
+      "type": "lounge",
+      "direction": "worse",
+      "title": "Pinnacle and Indulge: international lounge visits revised per quarter",
+      "summary": "International Priority Pass visits are now set per calendar quarter: one on Pinnacle and four on Indulge. Golf benefits were also changed.",
+      "before": null,
+      "after": "Pinnacle: 1 international lounge visit per quarter; Indulge: 4 per quarter",
+      "source_url": "https://www.indusind.bank.in/in/en/personal/credit-card-related/important-updates.html",
+      "source_title": "Important updates on IndusInd Bank Credit Cards",
+      "verified_on": "2026-11-30"
+    },
+    {
+      "id": "indusind-legend-lounge-removed-mar-2025",
+      "bank": "IndusInd Bank",
+      "cards": [
+        "Legend"
+      ],
+      "card_slugs": [
+        "indusind-legend-credit-card"
+      ],
+      "effective_date": "2025-03-07",
+      "announced_date": null,
+      "type": "lounge",
+      "direction": "worse",
+      "title": "Lounge access removed on IndusInd Legend card",
+      "summary": "The Legend credit card no longer offers lounge access.",
+      "before": null,
+      "after": "Lounge access discontinued",
+      "source_url": "https://www.indusind.bank.in/in/en/personal/credit-card-related/important-updates.html",
+      "source_title": "Important updates on IndusInd Bank Credit Cards",
+      "verified_on": "2026-11-30"
+    },
+    {
+      "id": "au-lounge-spend-based-jan-2025",
+      "bank": "AU Small Finance Bank",
+      "cards": [
+        "Zenith",
+        "Vetta",
+        "Xcite Ace",
+        "Xcite Ultra",
+        "SPONT",
+        "NOMO",
+        "ABC Pro"
+      ],
+      "card_slugs": [
+        "au-bank-zenith-credit-card",
+        "au-bank-vetta-credit-card",
+        "au-bank-xcite-ace-credit-card",
+        "au-bank-xcite-ultra-credit-card",
+        "au-bank-au-spont-credit-card",
+        "au-bank-au-nomo-credit-card",
+        "au-bank-abc-pro-credit-card"
+      ],
+      "effective_date": "2025-01-01",
+      "announced_date": null,
+      "type": "lounge",
+      "direction": "worse",
+      "title": "AU cards: domestic lounge needs Rs 20,000 spend in the quarter",
+      "summary": "Domestic lounge access on these AU cards became spend based, needing Rs 20,000 net retail spend in a calendar quarter.",
+      "before": null,
+      "after": "Rs 20,000 spend in a calendar quarter unlocks lounge in the same quarter (Vetta 1, others 2 visits per quarter)",
+      "source_url": "https://www.au.bank.in/pdf/abc-pro-credit-card/revision-of-usage-terms-and-conditions_jan_25.pdf",
+      "source_title": "Revision of AU Credit Card Usage Terms & Conditions (with effect from 1st January 2025)",
+      "verified_on": "2026-11-30"
+    },
+    {
+      "id": "icici-lounge-75k-spend-jan-2025",
+      "bank": "ICICI Bank",
+      "cards": [
+        "Most ICICI credit cards (excludes Diamant, Emeralde range, Emirates Emeralde, MakeMyTrip, Times Black)"
+      ],
+      "card_slugs": [
+        null
+      ],
+      "effective_date": "2025-01-01",
+      "announced_date": null,
+      "type": "lounge",
+      "direction": "worse",
+      "title": "Free domestic lounge needs Rs 75,000 spend in the previous quarter",
+      "summary": "Complimentary domestic lounge access on most ICICI cards now requires Rs 75,000 of eligible spend in the preceding quarter. Rent, government and education spends do not count.",
+      "before": null,
+      "after": "Rs 75,000 spend in preceding calendar quarter unlocks domestic lounge access for the next quarter",
+      "source_url": "https://www.icici.bank.in/personal-banking/cards/credit-card/upcoming-changes-features-and-charges.html",
+      "source_title": "Credit Cards - Upcoming changes to Credit Card features and charges",
+      "verified_on": "2026-11-30"
+    }
+  ]
+}
